@@ -1069,6 +1069,11 @@ func cleanup_old_decorations():
 script = SubResource("GDScript_esbpa")
 
 [node name="Forest" type="Sprite2D" parent="." unique_id=837879469]
-position = Vector2(576, 450)
-scale = Vector2(1.45, 1)
+position = Vector2(300, 450)
+scale = Vector2(1.7812501, 1.1484716)
+texture = ExtResource("1_cgat3")
+
+[node name="Forest2" type="Sprite2D" parent="." unique_id=1811369682]
+position = Vector2(900, 450)
+scale = Vector2(1.7812501, 1.1484716)
 texture = ExtResource("1_cgat3")
